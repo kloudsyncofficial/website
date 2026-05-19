@@ -1,0 +1,19 @@
+/* Careers Page Footer Fix */
+.careers-footer .footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+@media (max-width: 1024px) {
+    .careers-footer .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .careers-footer .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
